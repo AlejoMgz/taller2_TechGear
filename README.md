@@ -106,9 +106,9 @@ python manage.py migrate
 python manage.py runserver
 Accede a la aplicación en tu navegador a través de: http://127.0.0.1:8000/
 
-🌐 Aplicación Despliegue
-Vercel: taller2-tech-gear.vercel.app
-Render: https://techgear-api-4o81.onrender.com
+## Aplicacion desplegada
+- Frontend (Vercel): https://taller2-tech-gear.vercel.app
+- Backend (Render): https://techgear-api-4o81.onrender.com
 
 👨‍💻 Autor
 Alejandro Mesa Gutiérrez
